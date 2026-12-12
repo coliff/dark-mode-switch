@@ -23,7 +23,7 @@ jobs:
           persist-credentials: false
 
       - name: Install dependencies
-        run: npm install --no-package-lock
+        run: npm install --no-package-lock --no-fund --no-audit
 
       - name: Lint Code Base
         uses: super-linter/super-linter/slim@2da136927bd4a73596db63044b504547c62cb854 # v9.0.0
